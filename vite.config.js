@@ -3,8 +3,8 @@ import react from '@vitejs/plugin-react';
 
 // The browser talks only to Vite. Vite forwards /api to Spring Boot, so page and API share one
 // origin and the HttpOnly cookie + XSRF-TOKEN cookie are first-party (no CORS needed).
-// Other backend?  API_TARGET=https://your-backend.onrender.com npm run dev
-const API_TARGET = process.env.API_TARGET ?? 'http://localhost:8080';
+// Local Spring Boot instead?  API_TARGET=http://localhost:8080 npm run dev
+const API_TARGET = process.env.API_TARGET ?? 'https://candidate-shortlisting-system-backend-gklf.onrender.com';
 
 export default defineConfig({
   plugins: [react()],
